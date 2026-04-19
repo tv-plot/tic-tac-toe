@@ -1,4 +1,4 @@
-const gameDisplay = (function (game) {
+function displayGame(game) {
     const buttons = document.querySelectorAll(".space button");
     const gameStatus = document.getElementById("game-status");
     const restartBtn = document.getElementById("restart");
@@ -30,7 +30,7 @@ const gameDisplay = (function (game) {
     function updateGameInfo(turnResult) {
         if (!turnResult.hasNext) {
             if (turnResult.won) {
-                gameStatus.innerText = `${game.getCurrentPlayerName()} (${game.getCurrentPlayerMarker()}) won. Congrats! 🥳`;    
+                gameStatus.innerText = `${game.getCurrentPlayerName()} (${game.getCurrentPlayerMarker()}) won. Congrats! 🥳`;
             } else {
                 gameStatus.innerText = "It's a draw 🤝";
             }
@@ -46,4 +46,4 @@ const gameDisplay = (function (game) {
         btn.innerText = marker;
         btn.disabled = true;
     }
-}(game));
+}

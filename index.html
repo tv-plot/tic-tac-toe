@@ -49,8 +49,27 @@
         </div>
     </div>
 
-    <script src="game.js"></script>
+    <dialog id="pre-game-dialog" closedby="any">
+        <form id="pre-game-form">
+            <div class="player-name-input-area">
+                <label for="player1">Player 1 name:</label>
+                <input type="text" id="player1" name="player1" required minlength="1">
+            </div>
+            <div class="player-name-input-area">
+                <label for="player2">Player 2 name:</label>
+                <input type="text" id="player2" name="player2" required minlength="1">
+            </div>
+            <div>
+                <span id="name-err"></span>
+            </div>
+            
+            <button type="submit" id="start-game-btn">Start</button>
+        </form>
+    </dialog>
+
+    <script src="gameboard.js"></script>
     <script src="game-display.js"></script>
+    <script src="game.js"></script>
 </body>
 
 </html>

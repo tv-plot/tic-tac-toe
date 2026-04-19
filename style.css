@@ -29,3 +29,18 @@
     height: 100px;
     align-content: center;
 }
+
+#pre-game-form {
+    display: grid;
+    gap: 20px;
+}
+
+#start-game-btn {
+    width: 100px;
+    height: 30px;
+    justify-self: center;
+}
+
+#name-err {
+    color: red;
+}
