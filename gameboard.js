@@ -1,13 +1,5 @@
 const GRID_SIZE = 3;
 
-function createPlayer(name, marker) {
-    if (marker !== 'X' && marker !== 'O') {
-        throw Error("Marker should be either 'X' or 'O'");
-    }
-
-    return { name, marker };
-}
-
 function createSpot(x, y) {
     if (x < 0 || x > GRID_SIZE - 1) {
         throw Error('X must be between 0 and 2 inclusively');
@@ -18,7 +10,7 @@ function createSpot(x, y) {
     return { x, y };
 }
 
-const gameboard = (function () {
+function createGameboard() {
     const grid = new Array(GRID_SIZE);
     initGrid();
 
@@ -56,4 +48,6 @@ const gameboard = (function () {
     }
 
     return { getGrid, updateGrid, isMarked, reset };
-})();
+}
+
+export { GRID_SIZE, createSpot, createGameboard };
